@@ -11,14 +11,14 @@ INPUT name=password id=txtPassword type=password
 INPUT name=Login id=btnLogin type=submit
 INPUT name=button2 id=button2 type=button
 INPUT name=button3 id=button3 type=button
-INPUT name= id=totalPages type=hidden value=64591
+INPUT name= id=totalPages type=hidden value=64610
 INPUT name=textfield3 id=dispPage type=text
 INPUT name=button id=btnGoto type=submit
 INPUT name= id=pageNo type=hidden value=1
 INPUT name=size id=size type=hidden value=10
 pager html: <table width="100%" border="0" id="pagination" cellspacing="0" cellpadding="0" class="pagging_1">
                                         <tbody><tr>
-                                            <td align="left">Page <span id="pageNoTot">1</span> of <span id="pageTot">64591</span></td>
+                                            <td align="left">Page <span id="pageNoTot">1</span> of <span id="pageTot">64610</span></td>
                                             <td align="center"><input name="textfield3" type="text" id="dispPage" value="1" class="formTxtBox_1" style="width:20px;">
                                                 &nbsp;
                                                 <label class="formBtn_1 t-align-center">
@@ -28,14 +28,13 @@ pager html: <table width="100%" border="0" id="pagination" cellspacing="0" cellp
                                                     <li><font size="3">«</font> <a disabled="true" href="javascript:void(0)" id="btnFirst" style="color: gray;">First</a></li>
                                                     <li><font size="3">‹</font> <a disabled="true" href="javascript:void(0)" id="btnPrevious" style="colo
 page size set to: 0
-page 26 fully known; stopping (incremental)
+page 21 fully known; stopping (incremental)
 headers: ["S.\nNo.", "Tender/Proposal ID,\nReference No,\nPublic Status", "Procurement Nature,\nTitle", "Ministry,\nDivision,\nOrganization,\nPE", "Type,\nMethod", "Publishing Date and Time,\nClosing Date and Time"]
-first rows: [{"cells": ["1", "1359677,\n28.05.0000.000.901.07.0008.26,\nLive", "Goods,\n\n\nProcurement of Forklift and Related Services", "Ministry of Energy, Power and Mineral Resources,\nEnergy & Mineral Resources Division,\nGeological Survey of Bangladesh,\nOffice of the Project Director of ESDC-GSB, GSB", "ICT,\nOTM", "29-Nov-2026 13:00,\n10-Jan-2027 15:00"], "href": "javascript:void(0);"}, {"cells": ["2", "1383920,\n36 Abandoned Project/G-2n/Substation/Generator,\nLive", "Goods,\n\n\nConstruction of residential building for govt. employees at 36 Abandoned Plots in Chattogram at 18A/2, Nasirabad housing society. (Sub-Head: Supply and installation of Sub-station and Generator)", "Ministry of Housing and Public Works,\nPublic Works Department (PWD),\nChattogram PWD EM Division 1", "NCT,\nOTM", "29-Nov-2026 13:00,\n06-Dec-2026 16:00"], "href": "javascript:void(0);"}]
+first rows: [{"cells": ["1", "1384434,\n26/e-GP/OTM/EE/RHD/BRD/2026-2027,\nLive", "Works,\n\n\nSub-soil investigation & Topographical survey work for Ch. 07+274m (Dabagram Culvert) & Ch. 11+072 (Nurpur Culvert) of Dharkhar-Akhaura-Senarbadi Road (Z-1202) and Ch. 40+028 (Kalamura Bridge), Ch. 46+432 (Kharara Bridge), Ch. 48+907 (Mo...", "Ministry of Road Transport and Bridges,\nRoad Transport and Highways Division,\nRoads & Highways Department (RHD),\nBrahmanbaria Road Division", "NCT,\nOTM", "29-Nov-2026 23:30,\n14-Dec-2026 10:00"], "href": "javascript:void(0);"}, {"cells": ["2", "1384433,\n25/e-GP/OTM/EE/RHD/BRD/2026-2027,\nLive", "Works,\n\n\nSupplying and Installation of Traffic Signs, Concrete Guide Post, Road Marking & Painting works at Bhulta-Araihazar-Bancharampur-Nabinagar-Shibpur-Radhika Road (R-203), Cumilla (Mainamati)-Brahmanbaria (Sarail) Road (N-102), Sultanpur-Chinai...", "Ministry of Road Transport and Bridges,\nRoad Transport and Highways Division,\nRoads & Highways Department (RHD),\nBrahmanbaria Road Division", "NCT,\nOTM", "29-Nov-2026 23:30,\n14-Dec-2026 10:00"], "href": "javascript:void(0);"}]
 requests:
+GET https://www.eprocure.gov.bd/resources/common/StdTenderSearch.jsp?h=t
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/resources/common/StdTenderSearch.jsp?h=t
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
