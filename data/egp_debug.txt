@@ -11,14 +11,14 @@ INPUT name=password id=txtPassword type=password
 INPUT name=Login id=btnLogin type=submit
 INPUT name=button2 id=button2 type=button
 INPUT name=button3 id=button3 type=button
-INPUT name= id=totalPages type=hidden value=64633
+INPUT name= id=totalPages type=hidden value=64651
 INPUT name=textfield3 id=dispPage type=text
 INPUT name=button id=btnGoto type=submit
 INPUT name= id=pageNo type=hidden value=1
 INPUT name=size id=size type=hidden value=10
 pager html: <table width="100%" border="0" id="pagination" cellspacing="0" cellpadding="0" class="pagging_1">
                                         <tbody><tr>
-                                            <td align="left">Page <span id="pageNoTot">1</span> of <span id="pageTot">64633</span></td>
+                                            <td align="left">Page <span id="pageNoTot">1</span> of <span id="pageTot">64651</span></td>
                                             <td align="center"><input name="textfield3" type="text" id="dispPage" value="1" class="formTxtBox_1" style="width:20px;">
                                                 &nbsp;
                                                 <label class="formBtn_1 t-align-center">
@@ -28,15 +28,13 @@ pager html: <table width="100%" border="0" id="pagination" cellspacing="0" cellp
                                                     <li><font size="3">«</font> <a disabled="true" href="javascript:void(0)" id="btnFirst" style="color: gray;">First</a></li>
                                                     <li><font size="3">‹</font> <a disabled="true" href="javascript:void(0)" id="btnPrevious" style="colo
 page size set to: 0
-page 24 fully known; stopping (incremental)
+page 20 fully known; stopping (incremental)
 headers: ["S.\nNo.", "Tender/Proposal ID,\nReference No,\nPublic Status", "Procurement Nature,\nTitle", "Ministry,\nDivision,\nOrganization,\nPE", "Type,\nMethod", "Publishing Date and Time,\nClosing Date and Time"]
-first rows: [{"cells": ["1", "1383347,\n12/e-GP/Mundiv/2026-2027.,\nLive", "Works,\n\n\nRepair of Existing Pavement by Aggregate Base Type-II with Carpeting & Seal Coat work at Fatulla (Panchabati) - Munshiganj (Muktarpur) - Lahajanj- Mawa Road (R- 812) Mawa Link Road (Old Ferry Ghat Road) at Ch. 00+00 to 00+320 under Munshiganj ...", "Ministry of Road Transport and Bridges,\nRoad Transport and Highways Division,\nRoads & Highways Department (RHD),\nMunshiganj Road Division", "NCT,\nOTM", "30-Nov-2026 14:00,\n21-Dec-2026 10:00"], "href": "javascript:void(0);"}, {"cells": ["2", "1382714,\nAPP ID 227780,\nLive", "Works,\n\n\nMRIDP/TAR/RD-45\nImprovement of Chowrasta Bazar via Kodamtoli Fotapur & Horipur Road by BC from Ch. 1000-2200m under Tarakanda Upazila, District: Mymensingh (Road ID: 361184170)", "Ministry of Local Government, Rural Development and Co-operatives,\nLocal Government Division,\nLocal Government Engineering Department (LGED),\nOffice of the Executive Engineer, LGED, Mymensingh", "NCT,\nOTM", "30-Nov-2026 14:00,\n14-Dec-2026 14:00"], "href": "javascript:void(0);"}]
+first rows: [{"cells": ["1", "1385585,\n39.08.0000.000.007.07.0002.26-74,\nLive", "Physical Services,\n\n\nProcurement of Research Cruise Services, Transportation, Sample and Data Collection Service, Sample Preservation, Sample Courier Service and other related services during sample collection in Sundarbans Mangrove Forest and Wetland Area, Bangladesh (Post Monsoon)", "Ministry of Science and Technology,\nScience and Technology Division,\nBangladesh Oceanographic Research Institute,\nBlue Carbon Stock Assessment of Mangroves and Tidal Salt Marshes Ecosystem in Bangladesh Coast and Assessment of their Response to the Climate Change", "NCT,\nOTM", "01-Dec-2026 01:45,\n13-Dec-2026 17:00"], "href": "javascript:void(0);"}, {"cells": ["2", "1380605,\nBarguna/MQ-52/2275 1Date: 30-11-2026,\nLive", "Works,\n\n\nSlope protection of embankment and riverbank protective work at Fuljhuri Launch Ghat under Polder 41/6B from Km 19.200 to Km 19.450 = 0.250 Km in connection with ''Rehabilitation of Polder 41/6A, 41/6B & 41/7A and protection of vulnerable port...", "Ministry of Water Resources,\nBangladesh Water Development Board (BWDB),\nBarguna WD Division", "NCT,\nOTM", "01-Dec-2026 01:40,\n24-Dec-2026 12:00"], "href": "javascript:void(0);"}]
 requests:
+GET https://www.eprocure.gov.bd/resources/common/StdTenderSearch.jsp?h=t
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/resources/common/StdTenderSearch.jsp?h=t
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
