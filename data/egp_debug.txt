@@ -28,31 +28,12 @@ pager html: <table width="100%" border="0" id="pagination" cellspacing="0" cellp
                                                     <li><font size="3">«</font> <a disabled="true" href="javascript:void(0)" id="btnFirst" style="color: gray;">First</a></li>
                                                     <li><font size="3">‹</font> <a disabled="true" href="javascript:void(0)" id="btnPrevious" style="colo
 page size set to: 0
-page 21 fully known; stopping (incremental)
+page 2 fully known; stopping (incremental)
 headers: ["S.\nNo.", "Tender/Proposal ID,\nReference No,\nPublic Status", "Procurement Nature,\nTitle", "Ministry,\nDivision,\nOrganization,\nPE", "Type,\nMethod", "Publishing Date and Time,\nClosing Date and Time"]
-first rows: [{"cells": ["1", "1384434,\n26/e-GP/OTM/EE/RHD/BRD/2026-2027,\nLive", "Works,\n\n\nSub-soil investigation & Topographical survey work for Ch. 07+274m (Dabagram Culvert) & Ch. 11+072 (Nurpur Culvert) of Dharkhar-Akhaura-Senarbadi Road (Z-1202) and Ch. 40+028 (Kalamura Bridge), Ch. 46+432 (Kharara Bridge), Ch. 48+907 (Mo...", "Ministry of Road Transport and Bridges,\nRoad Transport and Highways Division,\nRoads & Highways Department (RHD),\nBrahmanbaria Road Division", "NCT,\nOTM", "29-Nov-2026 23:30,\n14-Dec-2026 10:00"], "href": "javascript:void(0);"}, {"cells": ["2", "1384433,\n25/e-GP/OTM/EE/RHD/BRD/2026-2027,\nLive", "Works,\n\n\nSupplying and Installation of Traffic Signs, Concrete Guide Post, Road Marking & Painting works at Bhulta-Araihazar-Bancharampur-Nabinagar-Shibpur-Radhika Road (R-203), Cumilla (Mainamati)-Brahmanbaria (Sarail) Road (N-102), Sultanpur-Chinai...", "Ministry of Road Transport and Bridges,\nRoad Transport and Highways Division,\nRoads & Highways Department (RHD),\nBrahmanbaria Road Division", "NCT,\nOTM", "29-Nov-2026 23:30,\n14-Dec-2026 10:00"], "href": "javascript:void(0);"}]
+first rows: [{"cells": ["1", "1383413,\nDEE/SDP/2026-27/GR-25,\nLive", "Goods,\n\n\nProcurement of Different type Carriage Transformer and other necessary electrical good under SSAE/IC/TL shop SDP.", "Ministry of Railways,\nBangladesh Railway,\nOffice of the Divisional Electrical Engineer, Saidpur", "NCT,\nOTM", "30-Nov-2026 05:59,\n10-Dec-2026 15:00"], "href": "javascript:void(0);"}, {"cells": ["2", "1384434,\n26/e-GP/OTM/EE/RHD/BRD/2026-2027,\nLive", "Works,\n\n\nSub-soil investigation & Topographical survey work for Ch. 07+274m (Dabagram Culvert) & Ch. 11+072 (Nurpur Culvert) of Dharkhar-Akhaura-Senarbadi Road (Z-1202) and Ch. 40+028 (Kalamura Bridge), Ch. 46+432 (Kharara Bridge), Ch. 48+907 (Mo...", "Ministry of Road Transport and Bridges,\nRoad Transport and Highways Division,\nRoads & Highways Department (RHD),\nBrahmanbaria Road Division", "NCT,\nOTM", "29-Nov-2026 23:30,\n14-Dec-2026 10:00"], "href": "javascript:void(0);"}]
 requests:
 GET https://www.eprocure.gov.bd/resources/common/StdTenderSearch.jsp?h=t
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/resources/common/StdTenderSearch.jsp?h=t
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
