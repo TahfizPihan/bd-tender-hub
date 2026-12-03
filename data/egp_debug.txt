@@ -11,14 +11,14 @@ INPUT name=password id=txtPassword type=password
 INPUT name=Login id=btnLogin type=submit
 INPUT name=button2 id=button2 type=button
 INPUT name=button3 id=button3 type=button
-INPUT name= id=totalPages type=hidden value=64737
+INPUT name= id=totalPages type=hidden value=64783
 INPUT name=textfield3 id=dispPage type=text
 INPUT name=button id=btnGoto type=submit
 INPUT name= id=pageNo type=hidden value=1
 INPUT name=size id=size type=hidden value=10
 pager html: <table width="100%" border="0" id="pagination" cellspacing="0" cellpadding="0" class="pagging_1">
                                         <tbody><tr>
-                                            <td align="left">Page <span id="pageNoTot">1</span> of <span id="pageTot">64737</span></td>
+                                            <td align="left">Page <span id="pageNoTot">1</span> of <span id="pageTot">64783</span></td>
                                             <td align="center"><input name="textfield3" type="text" id="dispPage" value="1" class="formTxtBox_1" style="width:20px;">
                                                 &nbsp;
                                                 <label class="formBtn_1 t-align-center">
@@ -28,25 +28,30 @@ pager html: <table width="100%" border="0" id="pagination" cellspacing="0" cellp
                                                     <li><font size="3">«</font> <a disabled="true" href="javascript:void(0)" id="btnFirst" style="color: gray;">First</a></li>
                                                     <li><font size="3">‹</font> <a disabled="true" href="javascript:void(0)" id="btnPrevious" style="colo
 page size set to: 0
-page 4 did not change; stopping
-page number text: [4, 64737]
-pager html after click: <table width="100%" border="0" id="pagination" cellspacing="0" cellpadding="0" class="pagging_1">
-                                        <tbody><tr>
-                                            <td align="left">Page <span id="pageNoTot">4</span> of <span id="pageTot">64737</span></td>
-                                            <td align="center"><input name="textfield3" type="text" id="dispPage" value="1" class="formTxtBox_1" style="width:20px;">
-                                                &nbsp;
-                                                <label class="formBtn_1 t-align-center">
-                                                    <input type="submit" name="button" id="btnGoto" value="Go To Page">
-                                                </label></td>
-                                            <td align="right" class="prevNext-container"><ul>
-                                                    <li><font size="3">«</font> <a href="javascript:void(0)" id="btnFirst" style="color: rgb(51, 51, 51);">First</a></li>
-                                                    <li><font size="3">‹</font> <a href="javascript:void(0)" id="btnPrevious" style="color: rgb(51, 51, 51);">
 headers: ["S.\nNo.", "Tender/Proposal ID,\nReference No,\nPublic Status", "Procurement Nature,\nTitle", "Ministry,\nDivision,\nOrganization,\nPE", "Type,\nMethod", "Publishing Date and Time,\nClosing Date and Time"]
-first rows: [{"cells": ["1", "1384970,\nT-1/1109; Dated: 02-12-2026,\nLive", "Works,\n\n\ne-Tender/NDR/OTM/PB-10/2026-27\nSupplying, fitting & fixing of Table, Chair, Drawer unit, Cabinet and others related civil works in Level-5, 6, # Room no-512, 608 in CE (Monitoring) & Directorate of Programe Offices at Pani Bhaban under...", "Ministry of Water Resources,\nBangladesh Water Development Board (BWDB),\nDhaka WD Division, BWDB", "NCT,\nOTM", "02-Dec-2026 20:00,\n15-Dec-2026 16:00"], "href": "javascript:void(0);"}, {"cells": ["2", "1384963,\nT-1/1102; Dated: 02-12-2026,\nLive", "Works,\n\n\ne-Tender/NDR/OTM/PB-03/2026-27\nSupplying, fitting & fixing of Drain line motor & sensor, Relay, V-velt, Water flow Sensor, AHU Filter, Buterfly valve, 10'' Y-strainer filter, Nut bolt, Flow switch sensor, PCB Board, Air bend, Pressure ...", "Ministry of Water Resources,\nBangladesh Water Development Board (BWDB),\nDhaka WD Division, BWDB", "NCT,\nOTM", "02-Dec-2026 20:00,\n15-Dec-2026 14:40"], "href": "javascript:void(0);"}]
+first rows: [{"cells": ["1", "1384310,\ne-GP/PSDCtg-31/2026-2027,\nLive", "Works,\n\n\nRepair, making, and replacement of different types of furniture for Procurement and Storage Division, Chattogram during the financial year 2026-2027.", "Ministry of Road Transport and Bridges,\nRoad Transport and Highways Division,\nRoads & Highways Department (RHD),\nProcurement & Storage Division, Chittagong", "NCT,\nOTM", "03-Dec-2026 23:15,\n14-Dec-2026 14:30"], "href": "javascript:void(0);"}, {"cells": ["2", "1384311,\ne-GP/PSDCtg-32/2026-2027,\nLive", "Works,\n\n\nRepair and replacement of computer accessories for Procurement and Storage Division, Chattogram during the financial year 2026-2027.", "Ministry of Road Transport and Bridges,\nRoad Transport and Highways Division,\nRoads & Highways Department (RHD),\nProcurement & Storage Division, Chittagong", "NCT,\nOTM", "03-Dec-2026 23:10,\n14-Dec-2026 14:30"], "href": "javascript:void(0);"}]
 requests:
-GET https://www.eprocure.gov.bd/resources/common/StdTenderSearch.jsp?h=t
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/resources/common/StdTenderSearch.jsp?h=t
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
