@@ -11,14 +11,14 @@ INPUT name=password id=txtPassword type=password
 INPUT name=Login id=btnLogin type=submit
 INPUT name=button2 id=button2 type=button
 INPUT name=button3 id=button3 type=button
-INPUT name= id=totalPages type=hidden value=64806
+INPUT name= id=totalPages type=hidden value=64814
 INPUT name=textfield3 id=dispPage type=text
 INPUT name=button id=btnGoto type=submit
 INPUT name= id=pageNo type=hidden value=1
 INPUT name=size id=size type=hidden value=10
 pager html: <table width="100%" border="0" id="pagination" cellspacing="0" cellpadding="0" class="pagging_1">
                                         <tbody><tr>
-                                            <td align="left">Page <span id="pageNoTot">1</span> of <span id="pageTot">64806</span></td>
+                                            <td align="left">Page <span id="pageNoTot">1</span> of <span id="pageTot">64814</span></td>
                                             <td align="center"><input name="textfield3" type="text" id="dispPage" value="1" class="formTxtBox_1" style="width:20px;">
                                                 &nbsp;
                                                 <label class="formBtn_1 t-align-center">
@@ -28,26 +28,13 @@ pager html: <table width="100%" border="0" id="pagination" cellspacing="0" cellp
                                                     <li><font size="3">«</font> <a disabled="true" href="javascript:void(0)" id="btnFirst" style="color: gray;">First</a></li>
                                                     <li><font size="3">‹</font> <a disabled="true" href="javascript:void(0)" id="btnPrevious" style="colo
 page size set to: 0
-page 25 fully known; stopping (incremental)
+page 9 fully known; stopping (incremental)
 headers: ["S.\nNo.", "Tender/Proposal ID,\nReference No,\nPublic Status", "Procurement Nature,\nTitle", "Ministry,\nDivision,\nOrganization,\nPE", "Type,\nMethod", "Publishing Date and Time,\nClosing Date and Time"]
-first rows: [{"cells": ["1", "1387719,\n25.36.3500.100.05.109.25-349/1,\nLive", "Works,\n\n\nSupply and installation works of medical gas pipe line system (MGPS) for 50 baded kidney dialysis center at Gopalganj Medical College Hospital, Gopalganj.", "Ministry of Housing and Public Works,\nPublic Works Department (PWD),\nGopalganj PWD Division", "NCT,\nOTM", "06-Dec-2026 17:40,\n17-Dec-2026 14:00"], "href": "javascript:void(0);"}, {"cells": ["2", "1386400,\nSEWdha,Memo No-182, Date:26-11-2026;,\nLive", "Goods,\n\n\nsupply & repair work of Nissan Pickup (Model D-22) Dhaka Metro-Tha-11-3519, Mitsubishi Pajero jeep (Model-4D-56) Dhaka Metro-Gha-05-0076, Toyota Hilux Pickup (Model-2KD) Dhaka Metro Tha-13-7209, Mitsubishi Pickup (Model-4D-56/L-200) Dh...", "Ministry of Road Transport and Bridges,\nRoad Transport and Highways Division,\nRoads & Highways Department (RHD),\nWorkshop Division, Tejgaon, Dhaka", "NCT,\nOTM", "06-Dec-2026 17:30,\n17-Dec-2026 16:29"], "href": "javascript:void(0);"}]
+first rows: [{"cells": ["1", "1383087,\ne-GP/RangaW-21/2026-2027,\nLive", "Goods,\n\n\nSupply of spare parts for Engine Overhauling, Fitting-fixing and repair works of 200 HP Cummins Engine (Model: 6CTA 8.3 ML, SL No-21455571) reserved for used at Chandraghona Ferryghat under RHD, Workshop Division, Rangamati during the year 2026-2027", "Ministry of Road Transport and Bridges,\nRoad Transport and Highways Division,\nRoads & Highways Department (RHD),\nWorkshop Division, Rangamati", "NCT,\nOTM", "06-Dec-2026 23:32,\n21-Dec-2026 14:30"], "href": "javascript:void(0);"}, {"cells": ["2", "1383086,\ne-GP/RangaW-20/2026-2027,\nLive", "Goods,\n\n\nSupply of spare parts for Engine Overhauling of 190 KW Man Engine (Model-D2866TE, SL No-629038) of Ferry No UT-01-031/2003 at Chandraghona Ferryghat under RHD, Workshop Division, Rangamati during the year 2026-2027", "Ministry of Road Transport and Bridges,\nRoad Transport and Highways Division,\nRoads & Highways Department (RHD),\nWorkshop Division, Rangamati", "NCT,\nOTM", "06-Dec-2026 23:30,\n21-Dec-2026 14:15"], "href": "javascript:void(0);"}]
 requests:
+GET https://www.eprocure.gov.bd/resources/common/StdTenderSearch.jsp?h=t
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/resources/common/StdTenderSearch.jsp?h=t
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
