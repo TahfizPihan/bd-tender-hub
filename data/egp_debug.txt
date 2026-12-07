@@ -11,14 +11,14 @@ INPUT name=password id=txtPassword type=password
 INPUT name=Login id=btnLogin type=submit
 INPUT name=button2 id=button2 type=button
 INPUT name=button3 id=button3 type=button
-INPUT name= id=totalPages type=hidden value=64814
+INPUT name= id=totalPages type=hidden value=64815
 INPUT name=textfield3 id=dispPage type=text
 INPUT name=button id=btnGoto type=submit
 INPUT name= id=pageNo type=hidden value=1
 INPUT name=size id=size type=hidden value=10
 pager html: <table width="100%" border="0" id="pagination" cellspacing="0" cellpadding="0" class="pagging_1">
                                         <tbody><tr>
-                                            <td align="left">Page <span id="pageNoTot">1</span> of <span id="pageTot">64814</span></td>
+                                            <td align="left">Page <span id="pageNoTot">1</span> of <span id="pageTot">64815</span></td>
                                             <td align="center"><input name="textfield3" type="text" id="dispPage" value="1" class="formTxtBox_1" style="width:20px;">
                                                 &nbsp;
                                                 <label class="formBtn_1 t-align-center">
@@ -28,19 +28,12 @@ pager html: <table width="100%" border="0" id="pagination" cellspacing="0" cellp
                                                     <li><font size="3">«</font> <a disabled="true" href="javascript:void(0)" id="btnFirst" style="color: gray;">First</a></li>
                                                     <li><font size="3">‹</font> <a disabled="true" href="javascript:void(0)" id="btnPrevious" style="colo
 page size set to: 0
-page 9 fully known; stopping (incremental)
+page 2 fully known; stopping (incremental)
 headers: ["S.\nNo.", "Tender/Proposal ID,\nReference No,\nPublic Status", "Procurement Nature,\nTitle", "Ministry,\nDivision,\nOrganization,\nPE", "Type,\nMethod", "Publishing Date and Time,\nClosing Date and Time"]
-first rows: [{"cells": ["1", "1383087,\ne-GP/RangaW-21/2026-2027,\nLive", "Goods,\n\n\nSupply of spare parts for Engine Overhauling, Fitting-fixing and repair works of 200 HP Cummins Engine (Model: 6CTA 8.3 ML, SL No-21455571) reserved for used at Chandraghona Ferryghat under RHD, Workshop Division, Rangamati during the year 2026-2027", "Ministry of Road Transport and Bridges,\nRoad Transport and Highways Division,\nRoads & Highways Department (RHD),\nWorkshop Division, Rangamati", "NCT,\nOTM", "06-Dec-2026 23:32,\n21-Dec-2026 14:30"], "href": "javascript:void(0);"}, {"cells": ["2", "1383086,\ne-GP/RangaW-20/2026-2027,\nLive", "Goods,\n\n\nSupply of spare parts for Engine Overhauling of 190 KW Man Engine (Model-D2866TE, SL No-629038) of Ferry No UT-01-031/2003 at Chandraghona Ferryghat under RHD, Workshop Division, Rangamati during the year 2026-2027", "Ministry of Road Transport and Bridges,\nRoad Transport and Highways Division,\nRoads & Highways Department (RHD),\nWorkshop Division, Rangamati", "NCT,\nOTM", "06-Dec-2026 23:30,\n21-Dec-2026 14:15"], "href": "javascript:void(0);"}]
+first rows: [{"cells": ["1", "1384600,\nUHC-ATRAI-MSR-26-27,\nLive", "Goods,\n\n\nProcurement of MSR Chemical and X Ray Items for UHC ATRAI", "Ministry of Health and Family Welfare,\nHealth Services Division,\nDirectorate General of Health Services (DGHS),\nAtrai Upazila Health Complex , Naogaon", "NCT,\nOTM", "07-Dec-2026 07:00,\n21-Dec-2026 15:00"], "href": "javascript:void(0);"}, {"cells": ["2", "1384599,\nUHC-ATRAI-MSR-26-27,\nLive", "Goods,\n\n\nProcurement of Linen Items for UHC ATRAI", "Ministry of Health and Family Welfare,\nHealth Services Division,\nDirectorate General of Health Services (DGHS),\nAtrai Upazila Health Complex , Naogaon", "NCT,\nOTM", "07-Dec-2026 07:00,\n21-Dec-2026 15:00"], "href": "javascript:void(0);"}]
 requests:
 GET https://www.eprocure.gov.bd/resources/common/StdTenderSearch.jsp?h=t
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/resources/common/StdTenderSearch.jsp?h=t
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
