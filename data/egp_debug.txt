@@ -11,14 +11,14 @@ INPUT name=password id=txtPassword type=password
 INPUT name=Login id=btnLogin type=submit
 INPUT name=button2 id=button2 type=button
 INPUT name=button3 id=button3 type=button
-INPUT name= id=totalPages type=hidden value=64916
+INPUT name= id=totalPages type=hidden value=64957
 INPUT name=textfield3 id=dispPage type=text
 INPUT name=button id=btnGoto type=submit
 INPUT name= id=pageNo type=hidden value=1
 INPUT name=size id=size type=hidden value=10
 pager html: <table width="100%" border="0" id="pagination" cellspacing="0" cellpadding="0" class="pagging_1">
                                         <tbody><tr>
-                                            <td align="left">Page <span id="pageNoTot">1</span> of <span id="pageTot">64916</span></td>
+                                            <td align="left">Page <span id="pageNoTot">1</span> of <span id="pageTot">64957</span></td>
                                             <td align="center"><input name="textfield3" type="text" id="dispPage" value="1" class="formTxtBox_1" style="width:20px;">
                                                 &nbsp;
                                                 <label class="formBtn_1 t-align-center">
@@ -28,9 +28,8 @@ pager html: <table width="100%" border="0" id="pagination" cellspacing="0" cellp
                                                     <li><font size="3">«</font> <a disabled="true" href="javascript:void(0)" id="btnFirst" style="color: gray;">First</a></li>
                                                     <li><font size="3">‹</font> <a disabled="true" href="javascript:void(0)" id="btnPrevious" style="colo
 page size set to: 0
-page 31 fully known; stopping (incremental)
 headers: ["S.\nNo.", "Tender/Proposal ID,\nReference No,\nPublic Status", "Procurement Nature,\nTitle", "Ministry,\nDivision,\nOrganization,\nPE", "Type,\nMethod", "Publishing Date and Time,\nClosing Date and Time"]
-first rows: [{"cells": ["1", "1376395,\nKUET/EIAA/2026-27/DG-2615/TE,\nLive", "Goods,\n\n\n DG-2615/TE\nSupply of Scientific Equipment for Wet Processing Lab (Package-2)", "Ministry of Education,\nSecondary and Higher Education Division,\nKhulna University of Engineering & Technology (KUET),\nOffice of the Project Director (EIAA)", "NCT,\nOTM", "09-Dec-2026 23:30,\n24-Dec-2026 15:15"], "href": "javascript:void(0);"}, {"cells": ["2", "1388853,\nKUET/EIAA/2026-27/DG-2619/MTE,\nLive", "Goods,\n\n\nDG-2619/MTE\nSupply of Scientific Equipment for Control System, Sensor and Instrumentation Lab (MTE)", "Ministry of Education,\nSecondary and Higher Education Division,\nKhulna University of Engineering & Technology (KUET),\nOffice of the Project Director (EIAA)", "NCT,\nOTM", "09-Dec-2026 23:30,\n24-Dec-2026 15:10"], "href": "javascript:void(0);"}]
+first rows: [{"cells": ["1", "1374012,\n36.02.0000.000.000.26.0008.26,\nLive", "Physical Services,\n\n\nHiring Transportation (1 Vehicle -Noah/Jeep) (Including driver salary, fuel cost, maintenance and all other costs)", "Ministry of Industries,\nBangladesh Small & Cottage Industries Corporation (BSCIC),\nBSCIC Nolgola Multipurpose Building, Dhaka", "NCT,\nOTM", "10-Dec-2026 15:30,\n17-Dec-2026 17:00"], "href": "javascript:void(0);"}, {"cells": ["2", "1373375,\n27.11.5100.824.20.26.486; Date: 14/11/2026,\nLive", "Works,\n\n\nRelocation of existing electrical lines, including the transportation of materials on both sides of the highway from Chandraganj Police Station to Palowaner Pol, Noakhali, under the project 'Upgradation of Comilla-Lalmai-Chandpur-Laxmipur-Begumgan...", "Ministry of Energy, Power and Mineral Resources,\nPower Division,\nBangladesh Power Development Board,\nSales and Distribution Division, BPDB, Laksmipur.", "NCT,\nOTM", "10-Dec-2026 15:30,\n24-Dec-2026 13:00"], "href": "javascript:void(0);"}]
 requests:
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
