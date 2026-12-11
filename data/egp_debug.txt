@@ -28,20 +28,12 @@ pager html: <table width="100%" border="0" id="pagination" cellspacing="0" cellp
                                                     <li><font size="3">«</font> <a disabled="true" href="javascript:void(0)" id="btnFirst" style="color: gray;">First</a></li>
                                                     <li><font size="3">‹</font> <a disabled="true" href="javascript:void(0)" id="btnPrevious" style="colo
 page size set to: 0
-page 10 fully known; stopping (incremental)
+page 2 fully known; stopping (incremental)
 headers: ["S.\nNo.", "Tender/Proposal ID,\nReference No,\nPublic Status", "Procurement Nature,\nTitle", "Ministry,\nDivision,\nOrganization,\nPE", "Type,\nMethod", "Publishing Date and Time,\nClosing Date and Time"]
 first rows: [{"cells": ["1", "1388127,\nDSCC/2026-27/Road Sweeper/P01,\nLive", "Goods,\n\n\nProcurement of Brand New Heavy Duty High-Dump Pure Suction Road Sweeper for DSCC Road cleaning.", "Ministry of Local Government, Rural Development and Co-operatives,\nLocal Government Division,\nDhaka South City Corporation,\nOffice of the Executive Engineer (Mechanical, WMD)", "NCT,\nOTM", "10-Dec-2026 23:40,\n04-Jan-2027 14:00"], "href": "javascript:void(0);"}, {"cells": ["2", "1389467,\nDSCC/2026-27/ Road sweeper/P02,\nLive", "Goods,\n\n\nProcurement of Brand New Heavy Duty Electric Suction Road Sweeper (EV Vehicle, Medium Size)", "Ministry of Local Government, Rural Development and Co-operatives,\nLocal Government Division,\nDhaka South City Corporation,\nOffice of the Executive Engineer (Mechanical, WMD)", "NCT,\nOTM", "10-Dec-2026 23:40,\n04-Jan-2027 14:00"], "href": "javascript:void(0);"}]
 requests:
 GET https://www.eprocure.gov.bd/resources/common/StdTenderSearch.jsp?h=t
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/resources/common/StdTenderSearch.jsp?h=t
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
