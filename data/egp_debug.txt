@@ -11,14 +11,14 @@ INPUT name=password id=txtPassword type=password
 INPUT name=Login id=btnLogin type=submit
 INPUT name=button2 id=button2 type=button
 INPUT name=button3 id=button3 type=button
-INPUT name= id=totalPages type=hidden value=64966
+INPUT name= id=totalPages type=hidden value=64991
 INPUT name=textfield3 id=dispPage type=text
 INPUT name=button id=btnGoto type=submit
 INPUT name= id=pageNo type=hidden value=1
 INPUT name=size id=size type=hidden value=10
 pager html: <table width="100%" border="0" id="pagination" cellspacing="0" cellpadding="0" class="pagging_1">
                                         <tbody><tr>
-                                            <td align="left">Page <span id="pageNoTot">1</span> of <span id="pageTot">64966</span></td>
+                                            <td align="left">Page <span id="pageNoTot">1</span> of <span id="pageTot">64991</span></td>
                                             <td align="center"><input name="textfield3" type="text" id="dispPage" value="1" class="formTxtBox_1" style="width:20px;">
                                                 &nbsp;
                                                 <label class="formBtn_1 t-align-center">
@@ -28,12 +28,32 @@ pager html: <table width="100%" border="0" id="pagination" cellspacing="0" cellp
                                                     <li><font size="3">«</font> <a disabled="true" href="javascript:void(0)" id="btnFirst" style="color: gray;">First</a></li>
                                                     <li><font size="3">‹</font> <a disabled="true" href="javascript:void(0)" id="btnPrevious" style="colo
 page size set to: 0
-page 2 fully known; stopping (incremental)
+page 10 did not change; stopping
+page number text: [10, 64991]
+pager html after click: <table width="100%" border="0" id="pagination" cellspacing="0" cellpadding="0" class="pagging_1">
+                                        <tbody><tr>
+                                            <td align="left">Page <span id="pageNoTot">10</span> of <span id="pageTot">64991</span></td>
+                                            <td align="center"><input name="textfield3" type="text" id="dispPage" value="1" class="formTxtBox_1" style="width:20px;">
+                                                &nbsp;
+                                                <label class="formBtn_1 t-align-center">
+                                                    <input type="submit" name="button" id="btnGoto" value="Go To Page">
+                                                </label></td>
+                                            <td align="right" class="prevNext-container"><ul>
+                                                    <li><font size="3">«</font> <a href="javascript:void(0)" id="btnFirst" style="color: rgb(51, 51, 51);">First</a></li>
+                                                    <li><font size="3">‹</font> <a href="javascript:void(0)" id="btnPrevious" style="color: rgb(51, 51, 51);"
 headers: ["S.\nNo.", "Tender/Proposal ID,\nReference No,\nPublic Status", "Procurement Nature,\nTitle", "Ministry,\nDivision,\nOrganization,\nPE", "Type,\nMethod", "Publishing Date and Time,\nClosing Date and Time"]
-first rows: [{"cells": ["1", "1392233,\nT-01/1464, Date: 09-12-2026,\nLive", "Works,\n\n\nRepair and maintenance work for the protection of Borobari Regulator at Pachmatha in Raiganj Union, Upazilla: Nageshwari, Dist: Kurigram and Fulkumar Regulator at Dhawriarkuti in Andharijhar Union, Upazilla: Bhurungamari, Dist: Kurigram during the fiscal year 2026-27.", "Ministry of Water Resources,\nBangladesh Water Development Board (BWDB),\nKurigram WD Division", "NCT,\nOTM", "12-Dec-2026 15:35,\n24-Dec-2026 14:00"], "href": "javascript:void(0);"}, {"cells": ["2", "1388127,\nDSCC/2026-27/Road Sweeper/P01,\nLive", "Goods,\n\n\nProcurement of Brand New Heavy Duty High-Dump Pure Suction Road Sweeper for DSCC Road cleaning.", "Ministry of Local Government, Rural Development and Co-operatives,\nLocal Government Division,\nDhaka South City Corporation,\nOffice of the Executive Engineer (Mechanical, WMD)", "NCT,\nOTM", "10-Dec-2026 23:40,\n04-Jan-2027 14:00"], "href": "javascript:void(0);"}]
+first rows: [{"cells": ["1", "1366116,\n58.04.6700.091.04.001.2026-1453, Date:13-12-2026,\nLive", "Goods,\n\n\nProcurement of Dietary Articles of Category-2 Schedule-KA (Various types of animal protein products-Package-4) for the period of January-2027 to June-2027", "Ministry of Home Affairs,\nPrisons Directorate,\nNarayanganj District Jail", "NCT,\nOTM", "13-Dec-2026 12:00,\n27-Dec-2026 14:00"], "href": "javascript:void(0);"}, {"cells": ["2", "1379305,\n43.23.0000.171.07.001.26/44,\nLive", "Services,\n\n\nStructural Analysis, Heritage Impact Assessment (HIA) and Landscape Design:\n\nStructural Analysis (crack analysis, load bearing test both wall and roof, brick strength test from BUET and material analysis).\nHeritage Imp...", "Ministry of Cultural Affairs,\nDepartment of Archaeology,\nAFCP RP Mughal Musa Khan Mosque, Dhaka Project", "NCT,\nQCBS", "13-Dec-2026 12:00,\n27-Dec-2026 15:00"], "href": "javascript:void(0);"}]
 requests:
 GET https://www.eprocure.gov.bd/resources/common/StdTenderSearch.jsp?h=t
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/resources/common/StdTenderSearch.jsp?h=t
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
