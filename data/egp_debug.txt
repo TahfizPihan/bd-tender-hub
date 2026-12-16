@@ -28,15 +28,12 @@ pager html: <table width="100%" border="0" id="pagination" cellspacing="0" cellp
                                                     <li><font size="3">«</font> <a disabled="true" href="javascript:void(0)" id="btnFirst" style="color: gray;">First</a></li>
                                                     <li><font size="3">‹</font> <a disabled="true" href="javascript:void(0)" id="btnPrevious" style="colo
 page size set to: 0
-page 5 fully known; stopping (incremental)
+page 2 fully known; stopping (incremental)
 headers: ["S.\nNo.", "Tender/Proposal ID,\nReference No,\nPublic Status", "Procurement Nature,\nTitle", "Ministry,\nDivision,\nOrganization,\nPE", "Type,\nMethod", "Publishing Date and Time,\nClosing Date and Time"]
-first rows: [{"cells": ["1", "1395123,\nBarguna/BGH/2026-27/OTM/05,\nLive", "Goods (Framework Agreement),\n\n\nProcurement of MSR Chemical Reagent for General Hospital Barguna.", "Ministry of Health and Family Welfare,\nHealth Services Division,\nDirectorate General of Health Services (DGHS),\nBarguna 250 bed General Hospital, Barguna", "NCT,\nOTM", "16-Dec-2026 01:06,\n30-Dec-2026 15:13"], "href": "javascript:void(0);"}, {"cells": ["2", "1395118,\nBarguna/BGH/2026-27/OTM/02,\nLive", "Goods (Framework Agreement),\n\n\nProcurement of MSR Instrument for General Hospital Barguna.", "Ministry of Health and Family Welfare,\nHealth Services Division,\nDirectorate General of Health Services (DGHS),\nBarguna 250 bed General Hospital, Barguna", "NCT,\nOTM", "16-Dec-2026 01:06,\n30-Dec-2026 14:00"], "href": "javascript:void(0);"}]
+first rows: [{"cells": ["1", "1395119,\nBarguna/BGH/2026-27/OTM/03,\nLive", "Goods (Framework Agreement),\n\n\nProcurement of MSR Gauge Bandage Cotton for General Hospital Barguna.", "Ministry of Health and Family Welfare,\nHealth Services Division,\nDirectorate General of Health Services (DGHS),\nBarguna 250 bed General Hospital, Barguna", "NCT,\nOTM", "16-Dec-2026 12:54,\n30-Dec-2026 14:00"], "href": "javascript:void(0);"}, {"cells": ["2", "1395123,\nBarguna/BGH/2026-27/OTM/05,\nLive", "Goods (Framework Agreement),\n\n\nProcurement of MSR Chemical Reagent for General Hospital Barguna.", "Ministry of Health and Family Welfare,\nHealth Services Division,\nDirectorate General of Health Services (DGHS),\nBarguna 250 bed General Hospital, Barguna", "NCT,\nOTM", "16-Dec-2026 01:06,\n30-Dec-2026 15:13"], "href": "javascript:void(0);"}]
 requests:
 GET https://www.eprocure.gov.bd/resources/common/StdTenderSearch.jsp?h=t
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/resources/common/StdTenderSearch.jsp?h=t
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
