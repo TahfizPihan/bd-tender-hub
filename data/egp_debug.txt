@@ -11,14 +11,14 @@ INPUT name=password id=txtPassword type=password
 INPUT name=Login id=btnLogin type=submit
 INPUT name=button2 id=button2 type=button
 INPUT name=button3 id=button3 type=button
-INPUT name= id=totalPages type=hidden value=65126
+INPUT name= id=totalPages type=hidden value=65127
 INPUT name=textfield3 id=dispPage type=text
 INPUT name=button id=btnGoto type=submit
 INPUT name= id=pageNo type=hidden value=1
 INPUT name=size id=size type=hidden value=10
 pager html: <table width="100%" border="0" id="pagination" cellspacing="0" cellpadding="0" class="pagging_1">
                                         <tbody><tr>
-                                            <td align="left">Page <span id="pageNoTot">1</span> of <span id="pageTot">65126</span></td>
+                                            <td align="left">Page <span id="pageNoTot">1</span> of <span id="pageTot">65127</span></td>
                                             <td align="center"><input name="textfield3" type="text" id="dispPage" value="1" class="formTxtBox_1" style="width:20px;">
                                                 &nbsp;
                                                 <label class="formBtn_1 t-align-center">
@@ -30,7 +30,7 @@ pager html: <table width="100%" border="0" id="pagination" cellspacing="0" cellp
 page size set to: 0
 page 2 fully known; stopping (incremental)
 headers: ["S.\nNo.", "Tender/Proposal ID,\nReference No,\nPublic Status", "Procurement Nature,\nTitle", "Ministry,\nDivision,\nOrganization,\nPE", "Type,\nMethod", "Publishing Date and Time,\nClosing Date and Time"]
-first rows: [{"cells": ["1", "1397466,\nCE, Memo No: 8211, Date: 15.12.2026,\nLive", "Works,\n\n\nExtra Work of Repair & Renovation 02 Nos Toilet Building (Building no- 13&14 ) for Tiles, Plastering and Painting Works, Supply and Installation of High Comode, Shower Mixture, Gyser at Tongi ijteema maidan of Gazipur District under Depart...", "Ministry of Local Government, Rural Development and Co-operatives,\nLocal Government Division,\nDepartment of Public Health Engineering (DPHE),\nOffice of the Executive Engineer ,DPHE, Gazipur", "NCT,\nOTM", "20-Dec-2026 01:01,\n27-Dec-2026 13:00"], "href": "javascript:void(0);"}, {"cells": ["2", "1306949,\nLRI/2026-27/GR-15,\nLive", "Goods,\n\n\nCarboy, Syringe, Pipettes and Others for Vaccines", "Ministry of Fisheries & Livestock,\nDepartment of Livestock Services (DLS),\nLivestock Research Institute", "NCT,\nOTM", "20-Dec-2026 01:00,\n30-Dec-2026 14:00"], "href": "javascript:void(0);"}]
+first rows: [{"cells": ["1", "1396721,\n36.03.1519.009.556.06.0106.19.594,\nLive", "Physical Services,\n\n\nHiring a bus to carry the company's office and factory workers and employees to and from the office through a contractor. This tender is invited for an agreement with a contract period of three years.", "Ministry of Industries,\nBangladesh Steel & Engineering Corporation (BSEC),\nGazi Wires Limited. (GWL)", "NCT,\nOTM", "20-Dec-2026 05:00,\n30-Dec-2026 14:00"], "href": "javascript:void(0);"}, {"cells": ["2", "1397466,\nCE, Memo No: 8211, Date: 15.12.2026,\nLive", "Works,\n\n\nExtra Work of Repair & Renovation 02 Nos Toilet Building (Building no- 13&14 ) for Tiles, Plastering and Painting Works, Supply and Installation of High Comode, Shower Mixture, Gyser at Tongi ijteema maidan of Gazipur District under Depart...", "Ministry of Local Government, Rural Development and Co-operatives,\nLocal Government Division,\nDepartment of Public Health Engineering (DPHE),\nOffice of the Executive Engineer ,DPHE, Gazipur", "NCT,\nOTM", "20-Dec-2026 01:01,\n27-Dec-2026 13:00"], "href": "javascript:void(0);"}]
 requests:
 GET https://www.eprocure.gov.bd/resources/common/StdTenderSearch.jsp?h=t
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
