@@ -28,16 +28,12 @@ pager html: <table width="100%" border="0" id="pagination" cellspacing="0" cellp
                                                     <li><font size="3">«</font> <a disabled="true" href="javascript:void(0)" id="btnFirst" style="color: gray;">First</a></li>
                                                     <li><font size="3">‹</font> <a disabled="true" href="javascript:void(0)" id="btnPrevious" style="colo
 page size set to: 0
-page 6 fully known; stopping (incremental)
+page 2 fully known; stopping (incremental)
 headers: ["S.\nNo.", "Tender/Proposal ID,\nReference No,\nPublic Status", "Procurement Nature,\nTitle", "Ministry,\nDivision,\nOrganization,\nPE", "Type,\nMethod", "Publishing Date and Time,\nClosing Date and Time"]
 first rows: [{"cells": ["1", "1398300,\n42.01.3900.556.14.002.26.1880, Date: 20/12/2026,\nLive", "Works,\n\n\nBank Protection work along the Left bank of Brahmaputra River at Dewanganj from Km 43.793 to Km 43.993 = 200 m in C/W \"Prevention of erosion of Brahmaputra River and Jinjiram River in Jamalpur District\" Under Jamalpur WD Division, BWDB Jamalpur", "Ministry of Water Resources,\nBangladesh Water Development Board (BWDB),\nJamalpur WD Division", "NCT,\nOTM", "20-Dec-2026 23:15,\n10-Jan-2027 23:20"], "href": "javascript:void(0);"}, {"cells": ["2", "1398302,\n42.01.3900.556.14.002.26.1880, Date: 20/12/2026,\nLive", "Works,\n\n\nBank Protection work along the Left bank of Brahmaputra River at Dewanganj from Km 43.993 to Km 44.193 = 200 m in C/W \"Prevention of erosion of Brahmaputra River and Jinjiram River in Jamalpur District\" Under Jamalpur WD Division, BWDB Jamalpur.", "Ministry of Water Resources,\nBangladesh Water Development Board (BWDB),\nJamalpur WD Division", "NCT,\nOTM", "20-Dec-2026 23:15,\n10-Jan-2027 23:20"], "href": "javascript:void(0);"}]
 requests:
 GET https://www.eprocure.gov.bd/resources/common/StdTenderSearch.jsp?h=t
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/resources/common/StdTenderSearch.jsp?h=t
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
