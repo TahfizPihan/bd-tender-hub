@@ -11,14 +11,14 @@ INPUT name=password id=txtPassword type=password
 INPUT name=Login id=btnLogin type=submit
 INPUT name=button2 id=button2 type=button
 INPUT name=button3 id=button3 type=button
-INPUT name= id=totalPages type=hidden value=65154
+INPUT name= id=totalPages type=hidden value=65159
 INPUT name=textfield3 id=dispPage type=text
 INPUT name=button id=btnGoto type=submit
 INPUT name= id=pageNo type=hidden value=1
 INPUT name=size id=size type=hidden value=10
 pager html: <table width="100%" border="0" id="pagination" cellspacing="0" cellpadding="0" class="pagging_1">
                                         <tbody><tr>
-                                            <td align="left">Page <span id="pageNoTot">1</span> of <span id="pageTot">65154</span></td>
+                                            <td align="left">Page <span id="pageNoTot">1</span> of <span id="pageTot">65159</span></td>
                                             <td align="center"><input name="textfield3" type="text" id="dispPage" value="1" class="formTxtBox_1" style="width:20px;">
                                                 &nbsp;
                                                 <label class="formBtn_1 t-align-center">
@@ -28,25 +28,13 @@ pager html: <table width="100%" border="0" id="pagination" cellspacing="0" cellp
                                                     <li><font size="3">«</font> <a disabled="true" href="javascript:void(0)" id="btnFirst" style="color: gray;">First</a></li>
                                                     <li><font size="3">‹</font> <a disabled="true" href="javascript:void(0)" id="btnPrevious" style="colo
 page size set to: 0
-page 18 fully known; stopping (incremental)
+page 6 fully known; stopping (incremental)
 headers: ["S.\nNo.", "Tender/Proposal ID,\nReference No,\nPublic Status", "Procurement Nature,\nTitle", "Ministry,\nDivision,\nOrganization,\nPE", "Type,\nMethod", "Publishing Date and Time,\nClosing Date and Time"]
-first rows: [{"cells": ["1", "1393602,\nGR11-KU/PD-478/2026,\nLive", "Goods,\n\n\nSupply, Installation, Commissioning, Software configuration of Biometric attendance for Khulna University", "Ministry of Education,\nSecondary and Higher Education Division,\nKhulna University,\nOffice of The Planning and Development", "NCT,\nOTM", "20-Dec-2026 18:00,\n05-Jan-2027 12:00"], "href": "javascript:void(0);"}, {"cells": ["2", "1390175,\n03.06.7364.325.14.143.26,\nLive", "Works,\n\n\nRepairing of potholes and wearing course at the South peripheral road and South side of canal road in Uttara EPZ", "Prime Minister's Office,\nBangladesh Export Processing Zones Authority (BEPZA),\nOffice of Executive Engineer (Civil), BEPZA", "NCT,\nOTM", "20-Dec-2026 18:00,\n04-Jan-2027 15:00"], "href": "javascript:void(0);"}]
+first rows: [{"cells": ["1", "1398300,\n42.01.3900.556.14.002.26.1880, Date: 20/12/2026,\nLive", "Works,\n\n\nBank Protection work along the Left bank of Brahmaputra River at Dewanganj from Km 43.793 to Km 43.993 = 200 m in C/W \"Prevention of erosion of Brahmaputra River and Jinjiram River in Jamalpur District\" Under Jamalpur WD Division, BWDB Jamalpur", "Ministry of Water Resources,\nBangladesh Water Development Board (BWDB),\nJamalpur WD Division", "NCT,\nOTM", "20-Dec-2026 23:15,\n10-Jan-2027 23:20"], "href": "javascript:void(0);"}, {"cells": ["2", "1398302,\n42.01.3900.556.14.002.26.1880, Date: 20/12/2026,\nLive", "Works,\n\n\nBank Protection work along the Left bank of Brahmaputra River at Dewanganj from Km 43.993 to Km 44.193 = 200 m in C/W \"Prevention of erosion of Brahmaputra River and Jinjiram River in Jamalpur District\" Under Jamalpur WD Division, BWDB Jamalpur.", "Ministry of Water Resources,\nBangladesh Water Development Board (BWDB),\nJamalpur WD Division", "NCT,\nOTM", "20-Dec-2026 23:15,\n10-Jan-2027 23:20"], "href": "javascript:void(0);"}]
 requests:
 GET https://www.eprocure.gov.bd/resources/common/StdTenderSearch.jsp?h=t
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/resources/common/StdTenderSearch.jsp?h=t
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
