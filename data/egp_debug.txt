@@ -11,14 +11,14 @@ INPUT name=password id=txtPassword type=password
 INPUT name=Login id=btnLogin type=submit
 INPUT name=button2 id=button2 type=button
 INPUT name=button3 id=button3 type=button
-INPUT name= id=totalPages type=hidden value=65186
+INPUT name= id=totalPages type=hidden value=65187
 INPUT name=textfield3 id=dispPage type=text
 INPUT name=button id=btnGoto type=submit
 INPUT name= id=pageNo type=hidden value=1
 INPUT name=size id=size type=hidden value=10
 pager html: <table width="100%" border="0" id="pagination" cellspacing="0" cellpadding="0" class="pagging_1">
                                         <tbody><tr>
-                                            <td align="left">Page <span id="pageNoTot">1</span> of <span id="pageTot">65186</span></td>
+                                            <td align="left">Page <span id="pageNoTot">1</span> of <span id="pageTot">65187</span></td>
                                             <td align="center"><input name="textfield3" type="text" id="dispPage" value="1" class="formTxtBox_1" style="width:20px;">
                                                 &nbsp;
                                                 <label class="formBtn_1 t-align-center">
@@ -28,27 +28,13 @@ pager html: <table width="100%" border="0" id="pagination" cellspacing="0" cellp
                                                     <li><font size="3">«</font> <a disabled="true" href="javascript:void(0)" id="btnFirst" style="color: gray;">First</a></li>
                                                     <li><font size="3">‹</font> <a disabled="true" href="javascript:void(0)" id="btnPrevious" style="colo
 page size set to: 0
-page 17 fully known; stopping (incremental)
+page 3 fully known; stopping (incremental)
 headers: ["S.\nNo.", "Tender/Proposal ID,\nReference No,\nPublic Status", "Procurement Nature,\nTitle", "Ministry,\nDivision,\nOrganization,\nPE", "Type,\nMethod", "Publishing Date and Time,\nClosing Date and Time"]
-first rows: [{"cells": ["1", "1398704,\nT-2/675, Dated:21-12-26,\nLive", "Works,\n\n\nEmergency Remaining work of Bank Protection work from km 25.900 to km 26.200= 0.300 in connection with Protection of Daulatkhan Pourashava, Chakighat and other more vulnerable area from the erosion of the Meghna River in Bhola District project und...", "Ministry of Water Resources,\nBangladesh Water Development Board (BWDB),\nBhola WD Division-1", "NCT,\nOTM", "21-Dec-2026 21:00,\n04-Jan-2027 16:00"], "href": "javascript:void(0);"}, {"cells": ["2", "1396149,\n44.03.0000.301.10.012.2026-,\nLive", "Goods,\n\n\nThe Procurement of Medicine Tablet, Capsule, Syrup and others 26 kinds.", "Ministry of Home Affairs,\nBangladesh Ansar & Village Defence Party,\nANSAR & VDP HOSPITAL", "NCT,\nOTM", "21-Dec-2026 20:00,\n04-Jan-2027 15:00"], "href": "javascript:void(0);"}]
+first rows: [{"cells": ["1", "1389969,\nZ4_WD-16-SP-Ward-35_2026-27,\nLive", "Works,\n\n\nDevelopment work on roads and drains Jindabahar 2nd Lane, Samsabad Lane, the road in front of Haji Jumman Community Centre and K.P. Ghosh Street (near Chini Tukura Mosque) at Ward no 32.", "Ministry of Local Government, Rural Development and Co-operatives,\nLocal Government Division,\nDhaka South City Corporation,\nOffice of the Executive Engineer (Zone-4)", "NCT,\nOTM", "21-Dec-2026 23:00,\n06-Jan-2027 14:00"], "href": "javascript:void(0);"}, {"cells": ["2", "1390756,\nZ4-WD-17-SP-Ward-32_2026-27,\nLive", "Works,\n\n\nDevelopment work on the road including drains along Bangshal Main Road, from Holding No. 109 to Lady Bagan Park at Ward No. 32.", "Ministry of Local Government, Rural Development and Co-operatives,\nLocal Government Division,\nDhaka South City Corporation,\nOffice of the Executive Engineer (Zone-4)", "NCT,\nOTM", "21-Dec-2026 23:00,\n06-Jan-2027 14:00"], "href": "javascript:void(0);"}]
 requests:
 GET https://www.eprocure.gov.bd/resources/common/StdTenderSearch.jsp?h=t
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/resources/common/StdTenderSearch.jsp?h=t
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
