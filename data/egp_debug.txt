@@ -11,14 +11,14 @@ INPUT name=password id=txtPassword type=password
 INPUT name=Login id=btnLogin type=submit
 INPUT name=button2 id=button2 type=button
 INPUT name=button3 id=button3 type=button
-INPUT name= id=totalPages type=hidden value=65253
+INPUT name= id=totalPages type=hidden value=65293
 INPUT name=textfield3 id=dispPage type=text
 INPUT name=button id=btnGoto type=submit
 INPUT name= id=pageNo type=hidden value=1
 INPUT name=size id=size type=hidden value=10
 pager html: <table width="100%" border="0" id="pagination" cellspacing="0" cellpadding="0" class="pagging_1">
                                         <tbody><tr>
-                                            <td align="left">Page <span id="pageNoTot">1</span> of <span id="pageTot">65253</span></td>
+                                            <td align="left">Page <span id="pageNoTot">1</span> of <span id="pageTot">65293</span></td>
                                             <td align="center"><input name="textfield3" type="text" id="dispPage" value="1" class="formTxtBox_1" style="width:20px;">
                                                 &nbsp;
                                                 <label class="formBtn_1 t-align-center">
@@ -28,13 +28,31 @@ pager html: <table width="100%" border="0" id="pagination" cellspacing="0" cellp
                                                     <li><font size="3">«</font> <a disabled="true" href="javascript:void(0)" id="btnFirst" style="color: gray;">First</a></li>
                                                     <li><font size="3">‹</font> <a disabled="true" href="javascript:void(0)" id="btnPrevious" style="colo
 page size set to: 0
-page 3 fully known; stopping (incremental)
 headers: ["S.\nNo.", "Tender/Proposal ID,\nReference No,\nPublic Status", "Procurement Nature,\nTitle", "Ministry,\nDivision,\nOrganization,\nPE", "Type,\nMethod", "Publishing Date and Time,\nClosing Date and Time"]
-first rows: [{"cells": ["1", "1328261,\nUHC-ISWARDI-MSR-26-27,\nLive", "Goods,\n\n\nProcurement of NON EDCL medicine for UHC Iswardi", "Ministry of Health and Family Welfare,\nHealth Services Division,\nDirectorate General of Health Services (DGHS),\nIswardi Upazila Health Complex , Pabna", "NCT,\nOTM", "24-Dec-2026 07:00,\n07-Jan-2027 14:00"], "href": "javascript:void(0);"}, {"cells": ["2", "1341510,\nUHC-ISWARDI-MSR-26-27,\nLive", "Goods,\n\n\nProcurement of MSR Linen for UHC Iswardi.", "Ministry of Health and Family Welfare,\nHealth Services Division,\nDirectorate General of Health Services (DGHS),\nIswardi Upazila Health Complex , Pabna", "NCT,\nOTM", "24-Dec-2026 07:00,\n07-Jan-2027 14:00"], "href": "javascript:void(0);"}]
+first rows: [{"cells": ["1", "1397034,\n27.21.0000.669.07.002.26.454, Date: 17/12/2026,\nLive", "Goods,\n\n\nSupply of LED Flood Light for different 400kV Grid Substations under Grid Circle, Chattogram, Power Grid.", "Ministry of Energy, Power and Mineral Resources,\nPower Division,\nPower Grid Bangladesh PLC,\nGrid Circle, Chattogram", "NCT,\nOTM", "24-Dec-2026 16:15,\n12-Jan-2027 14:00"], "href": "javascript:void(0);"}, {"cells": ["2", "1396791,\n27.21.0000.669.07.002.26.453, Date: 17/12/2026,\nLive", "Works,\n\n\nRepair and Maintenance of CCTV Surveillance System at Mirsharai 400/230kV Grid Substation Under Grid Circle-Chattogram, Power Grid.", "Ministry of Energy, Power and Mineral Resources,\nPower Division,\nPower Grid Bangladesh PLC,\nGrid Circle, Chattogram", "NCT,\nOTM", "24-Dec-2026 16:15,\n12-Jan-2027 14:00"], "href": "javascript:void(0);"}]
 requests:
-GET https://www.eprocure.gov.bd/resources/common/StdTenderSearch.jsp?h=t
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/resources/common/StdTenderSearch.jsp?h=t
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
