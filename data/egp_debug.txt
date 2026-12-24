@@ -11,14 +11,14 @@ INPUT name=password id=txtPassword type=password
 INPUT name=Login id=btnLogin type=submit
 INPUT name=button2 id=button2 type=button
 INPUT name=button3 id=button3 type=button
-INPUT name= id=totalPages type=hidden value=65293
+INPUT name= id=totalPages type=hidden value=65306
 INPUT name=textfield3 id=dispPage type=text
 INPUT name=button id=btnGoto type=submit
 INPUT name= id=pageNo type=hidden value=1
 INPUT name=size id=size type=hidden value=10
 pager html: <table width="100%" border="0" id="pagination" cellspacing="0" cellpadding="0" class="pagging_1">
                                         <tbody><tr>
-                                            <td align="left">Page <span id="pageNoTot">1</span> of <span id="pageTot">65293</span></td>
+                                            <td align="left">Page <span id="pageNoTot">1</span> of <span id="pageTot">65306</span></td>
                                             <td align="center"><input name="textfield3" type="text" id="dispPage" value="1" class="formTxtBox_1" style="width:20px;">
                                                 &nbsp;
                                                 <label class="formBtn_1 t-align-center">
@@ -28,19 +28,13 @@ pager html: <table width="100%" border="0" id="pagination" cellspacing="0" cellp
                                                     <li><font size="3">«</font> <a disabled="true" href="javascript:void(0)" id="btnFirst" style="color: gray;">First</a></li>
                                                     <li><font size="3">‹</font> <a disabled="true" href="javascript:void(0)" id="btnPrevious" style="colo
 page size set to: 0
+page 15 fully known; stopping (incremental)
 headers: ["S.\nNo.", "Tender/Proposal ID,\nReference No,\nPublic Status", "Procurement Nature,\nTitle", "Ministry,\nDivision,\nOrganization,\nPE", "Type,\nMethod", "Publishing Date and Time,\nClosing Date and Time"]
-first rows: [{"cells": ["1", "1397034,\n27.21.0000.669.07.002.26.454, Date: 17/12/2026,\nLive", "Goods,\n\n\nSupply of LED Flood Light for different 400kV Grid Substations under Grid Circle, Chattogram, Power Grid.", "Ministry of Energy, Power and Mineral Resources,\nPower Division,\nPower Grid Bangladesh PLC,\nGrid Circle, Chattogram", "NCT,\nOTM", "24-Dec-2026 16:15,\n12-Jan-2027 14:00"], "href": "javascript:void(0);"}, {"cells": ["2", "1396791,\n27.21.0000.669.07.002.26.453, Date: 17/12/2026,\nLive", "Works,\n\n\nRepair and Maintenance of CCTV Surveillance System at Mirsharai 400/230kV Grid Substation Under Grid Circle-Chattogram, Power Grid.", "Ministry of Energy, Power and Mineral Resources,\nPower Division,\nPower Grid Bangladesh PLC,\nGrid Circle, Chattogram", "NCT,\nOTM", "24-Dec-2026 16:15,\n12-Jan-2027 14:00"], "href": "javascript:void(0);"}]
+first rows: [{"cells": ["1", "1401956,\nT-1/960; Dated:23-12-2026,\nLive", "Works,\n\n\nRe-Excavation of Char Satmatia Khal from KM. 0.00 to KM 2.400 at Edilpur Union in Gosairhat Uzazila in shariatpur district under Shariatpur WD Division, BWDB, Shariatpur.", "Ministry of Water Resources,\nBangladesh Water Development Board (BWDB),\nShariatpur WD Division", "NCT,\nOTM", "24-Dec-2026 23:58,\n04-Jan-2027 11:15"], "href": "javascript:void(0);"}, {"cells": ["2", "1372063,\n46.10.0000.009.058.14.145.26,\nLive", "Works,\n\n\nDevelopment of road along with RCC pipe drain from Kathaldia Bridge to Ward No. 42 connecting road and up to circular road adjacent to Kathaldia Mandir including lane and by-lanes under Ward No. 43.", "Ministry of Local Government, Rural Development and Co-operatives,\nLocal Government Division,\nDhaka North City Corporation,\nOffice of the Executive Engineer, Zone 09", "NCT,\nOTM", "24-Dec-2026 23:57,\n19-Jan-2027 15:00"], "href": "javascript:void(0);"}]
 requests:
+GET https://www.eprocure.gov.bd/resources/common/StdTenderSearch.jsp?h=t
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
+POST https://www.eprocure.gov.bd/resources/common/StdTenderSearch.jsp?h=t
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
