@@ -28,17 +28,13 @@ pager html: <table width="100%" border="0" id="pagination" cellspacing="0" cellp
                                                     <li><font size="3">«</font> <a disabled="true" href="javascript:void(0)" id="btnFirst" style="color: gray;">First</a></li>
                                                     <li><font size="3">‹</font> <a disabled="true" href="javascript:void(0)" id="btnPrevious" style="colo
 page size set to: 0
-page 7 fully known; stopping (incremental)
+page 3 fully known; stopping (incremental)
 headers: ["S.\nNo.", "Tender/Proposal ID,\nReference No,\nPublic Status", "Procurement Nature,\nTitle", "Ministry,\nDivision,\nOrganization,\nPE", "Type,\nMethod", "Publishing Date and Time,\nClosing Date and Time"]
-first rows: [{"cells": ["1", "1401814,\neGP/Eden/SEee2301/291126/SDE-1/2026-27/Tender-047,\nLive", "Works,\n\n\nRepair, Renovation and Replacement including modernization works of 3rd floor at Building No. 03 Room No. 341 Secretary office room of the Health Service Division Ministry of Health and Family Welfare in Bangladesh Secretariat", "Ministry of Housing and Public Works,\nPublic Works Department (PWD),\nEden Bhabon PWD Division, Bangladesh Secretariate, Dhaka", "NCT,\nOTM", "23-Dec-2026 23:59,\n03-Jan-2027 14:00"], "href": "javascript:void(0);"}, {"cells": ["2", "1401813,\neGP/Eden/SEee2691/201226/SDE-2/2026-27/Tender-050,\nLive", "Works,\n\n\nRepair renovation and Replacement of office setup in NSI Building 2nd floor at Bangladesh Secretariat, Dhaka.", "Ministry of Housing and Public Works,\nPublic Works Department (PWD),\nEden Bhabon PWD Division, Bangladesh Secretariate, Dhaka", "NCT,\nOTM", "23-Dec-2026 23:59,\n03-Jan-2027 14:00"], "href": "javascript:void(0);"}]
+first rows: [{"cells": ["1", "1328261,\nUHC-ISWARDI-MSR-26-27,\nLive", "Goods,\n\n\nProcurement of NON EDCL medicine for UHC Iswardi", "Ministry of Health and Family Welfare,\nHealth Services Division,\nDirectorate General of Health Services (DGHS),\nIswardi Upazila Health Complex , Pabna", "NCT,\nOTM", "24-Dec-2026 07:00,\n07-Jan-2027 14:00"], "href": "javascript:void(0);"}, {"cells": ["2", "1341510,\nUHC-ISWARDI-MSR-26-27,\nLive", "Goods,\n\n\nProcurement of MSR Linen for UHC Iswardi.", "Ministry of Health and Family Welfare,\nHealth Services Division,\nDirectorate General of Health Services (DGHS),\nIswardi Upazila Health Complex , Pabna", "NCT,\nOTM", "24-Dec-2026 07:00,\n07-Jan-2027 14:00"], "href": "javascript:void(0);"}]
 requests:
 GET https://www.eprocure.gov.bd/resources/common/StdTenderSearch.jsp?h=t
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/resources/common/StdTenderSearch.jsp?h=t
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
