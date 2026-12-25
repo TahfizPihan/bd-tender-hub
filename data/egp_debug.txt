@@ -28,25 +28,12 @@ pager html: <table width="100%" border="0" id="pagination" cellspacing="0" cellp
                                                     <li><font size="3">«</font> <a disabled="true" href="javascript:void(0)" id="btnFirst" style="color: gray;">First</a></li>
                                                     <li><font size="3">‹</font> <a disabled="true" href="javascript:void(0)" id="btnPrevious" style="colo
 page size set to: 0
-page 15 fully known; stopping (incremental)
+page 2 fully known; stopping (incremental)
 headers: ["S.\nNo.", "Tender/Proposal ID,\nReference No,\nPublic Status", "Procurement Nature,\nTitle", "Ministry,\nDivision,\nOrganization,\nPE", "Type,\nMethod", "Publishing Date and Time,\nClosing Date and Time"]
 first rows: [{"cells": ["1", "1401956,\nT-1/960; Dated:23-12-2026,\nLive", "Works,\n\n\nRe-Excavation of Char Satmatia Khal from KM. 0.00 to KM 2.400 at Edilpur Union in Gosairhat Uzazila in shariatpur district under Shariatpur WD Division, BWDB, Shariatpur.", "Ministry of Water Resources,\nBangladesh Water Development Board (BWDB),\nShariatpur WD Division", "NCT,\nOTM", "24-Dec-2026 23:58,\n04-Jan-2027 11:15"], "href": "javascript:void(0);"}, {"cells": ["2", "1372063,\n46.10.0000.009.058.14.145.26,\nLive", "Works,\n\n\nDevelopment of road along with RCC pipe drain from Kathaldia Bridge to Ward No. 42 connecting road and up to circular road adjacent to Kathaldia Mandir including lane and by-lanes under Ward No. 43.", "Ministry of Local Government, Rural Development and Co-operatives,\nLocal Government Division,\nDhaka North City Corporation,\nOffice of the Executive Engineer, Zone 09", "NCT,\nOTM", "24-Dec-2026 23:57,\n19-Jan-2027 15:00"], "href": "javascript:void(0);"}]
 requests:
 GET https://www.eprocure.gov.bd/resources/common/StdTenderSearch.jsp?h=t
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/resources/common/StdTenderSearch.jsp?h=t
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
-POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
 POST https://www.eprocure.gov.bd/TenderDetailsServlet
