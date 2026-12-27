@@ -4,7 +4,7 @@ title: eTender/eProposal Search Results
 form controls:
 SELECT name=namelanguage id=idlanguage type=select-one options=en_US:English/bn_IN:Bangla
 INPUT name=keyword id=txtKeyword type=text
-SELECT name=cmbSearchTab id=cmbSearchTab type=select-one options=1:eTenders/2:Annual Procurement Plans/3:eContracts/4:eExperience
+SELECT name=cmbSearchTab id=cmbSearchTab type=select-one options=1:eTenders/2:Annual Procurement Plans/3:eContracts/4:eExperience/5:Enlistment
 INPUT name=keyword id=btnKeyword type=button
 INPUT name=emailId id=txtEmailId type=text
 INPUT name=password id=txtPassword type=password
