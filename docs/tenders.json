@@ -1,19 +1,20 @@
 {
- "generated_at": "2026-12-28T01:00:11+00:00",
+ "generated_at": "2026-12-28T11:16:31+00:00",
  "collector_version": 3,
- "count": 11239,
+ "count": 11245,
  "sources": [
   {
    "id": "bppa-govt",
    "name": "BPPA tender notices (Govt)",
    "ok": true,
-   "count": 76
+   "count": 96
   },
   {
    "id": "egp-list",
    "name": "e-GP eTenders list (Govt)",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "count": 0,
+   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.eprocure.gov.bd/resources/common/StdTenderSearch.jsp?h=t\nCall log:\n  - navigating to \"https://www.eprocure.gov.bd/resources/common/StdTenderSearch.jsp?h=t\", waiting until \"domcontentloaded\"\n"
   },
   {
    "id": "worldbank-bd",
@@ -86,6 +87,166 @@
   }
  ],
  "tenders": [
+  {
+   "id": "bppa-goods-99181",
+   "title": "Rampal 442 MWp Solar Power Plant Construction Project on Turn-key Basis [Design, Engineering, Manufacturing, Supply, Installation, Testing & Commissioning and 2 (Two) Years Warranty Period] - 3083",
+   "organization": "Bangladesh Power Development Board.",
+   "category": "Civil works",
+   "deadline": "2027-02-16",
+   "published": "2026-12-28",
+   "summary": "As mentioned in Tender Document. -",
+   "link": "https://www.bppa.gov.bd/advertisement-goods/details-99181.html",
+   "source_id": "bppa-govt",
+   "source": "BPPA tender notices (Govt)",
+   "kind": "public",
+   "first_seen": "2026-12-28T11:16:31+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
+   "also_at": [],
+   "nature": "Goods",
+   "ref_no": "27.11.0000.101.14.086.26-3083",
+   "deadline_time": "12:00 PM",
+   "district": "Dhaka",
+   "needs_ai": false,
+   "via": "bppa",
+   "ministry": "Ministry of Energy, Power and Minearal Resources",
+   "proc_type": "ICT",
+   "funding": "-",
+   "doc_price": "TK. 12,000.00 (Tk. Twelve Thousand) only",
+   "detail_done": true
+  },
+  {
+   "id": "bppa-works-99177",
+   "title": "Different B & R Works of Bangladesh Army for the financial year 2026-202 (As per Ser No. 15) 15 of 2026-2027/E-6",
+   "organization": "DW & CE (Army)",
+   "category": "Civil works",
+   "deadline": "2027-01-28",
+   "published": "2026-12-28",
+   "summary": "Renewal/Renovation/Modification including ancillary works to existing SM BK bldg No.122 (CMH), AAP-158 (81 Brigade), DP-10 (Div HQ), DP-16 (Static Signal), and DHA-P-29 (15 Bengal Quarter Guard) and bldg No. 79; and bldg No. 226 (Offrs' Mess) and bldg No. 227 (Office bldg) at CMP&S area through abnormal Repair at Savar Cantt. -",
+   "link": "https://www.bppa.gov.bd/advertisement-works/details-99177.html",
+   "source_id": "bppa-govt",
+   "source": "BPPA tender notices (Govt)",
+   "kind": "public",
+   "first_seen": "2026-12-28T11:16:31+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
+   "also_at": [],
+   "nature": "Works",
+   "deadline_time": "12:00 PM",
+   "district": "Dhaka",
+   "needs_ai": false,
+   "via": "bppa",
+   "ministry": "Ministry of Defence",
+   "method": "OTM",
+   "proc_type": "NCT",
+   "funding": "-",
+   "doc_price": "Tk.2,000.00 /-",
+   "ref_no": "15of2026-2027/E-6",
+   "detail_done": true
+  },
+  {
+   "id": "bppa-works-99178",
+   "title": "Different B & R Works of Bangladesh Army for the financial year 2026-2027 (As per Ser No. 15) 13 of 2026-2027/E-6",
+   "organization": "DW & CE (Army)",
+   "category": "Civil works",
+   "deadline": "2027-01-18",
+   "published": "2026-12-28",
+   "summary": "Renewal/Renovation/Modification including ancillary works to Bldg No. TY-10 of Division HQ area, Bldg No. TY-08 (Office) of 504 DOC area; Bldg No. 17 (SM BK) of 35 Field Ambulance area; Bldg No. PT- 132 (SM BK) at 23 Bir; and Bldg No. PT-162 (Mess Complex) of Station Officers' Mess 'C' area through abnormal Repair at Cumilla Cantt.",
+   "link": "https://www.bppa.gov.bd/advertisement-works/details-99178.html",
+   "source_id": "bppa-govt",
+   "source": "BPPA tender notices (Govt)",
+   "kind": "public",
+   "first_seen": "2026-12-28T11:16:31+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
+   "also_at": [],
+   "nature": "Works",
+   "deadline_time": "12:00 PM",
+   "district": "Dhaka",
+   "needs_ai": false,
+   "via": "bppa",
+   "ministry": "Ministry of Defence",
+   "method": "OTM",
+   "proc_type": "NCT",
+   "funding": "-",
+   "doc_price": "Tk.2,000.00 / Tk.1,000.00",
+   "ref_no": "13of2026-2027/E-6",
+   "detail_done": true
+  },
+  {
+   "id": "bppa-works-99179",
+   "title": "Different B & R Works of Bangladesh Army for the financial year 2026-2 (As per Ser No. 15) 16 of 2026-2027/E-6",
+   "organization": "DW & CE (Army) Dhaka Cantt",
+   "category": "Civil works",
+   "deadline": "2027-02-01",
+   "published": "2026-12-28",
+   "summary": "Renewal/Renovation/Modification including ancillary Rangpur Cantt works to existing bldg No.171 and 235 (JCOS Qtr) at Shaheed Mostafa Nagar area through abnormal Repair at Rangpur Cantt.",
+   "link": "https://www.bppa.gov.bd/advertisement-works/details-99179.html",
+   "source_id": "bppa-govt",
+   "source": "BPPA tender notices (Govt)",
+   "kind": "public",
+   "first_seen": "2026-12-28T11:16:31+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
+   "also_at": [],
+   "nature": "Works",
+   "deadline_time": "12:00 PM",
+   "district": "Dhaka",
+   "needs_ai": false,
+   "via": "bppa",
+   "ministry": "Ministry of Defence",
+   "method": "OTM",
+   "proc_type": "NCT",
+   "funding": "-",
+   "ref_no": "16of2026-2027/E-6",
+   "detail_done": true
+  },
+  {
+   "id": "bppa-services-10763",
+   "title": "Selection of a Consulting Firm/Organization for Development of National Policy on Vector Management, National Integrated Vector Management (IVM) Guideline and Standard Operating Procedures (SoPs) (Package No.: IUPHPSP-SD-17) Memo. No",
+   "organization": "Project Director , Improvement of Urban Public Health Services Project (IUPHPSP)",
+   "category": "Consultancy",
+   "deadline": "2027-02-11",
+   "published": "2026-12-28",
+   "summary": "",
+   "link": "https://www.bppa.gov.bd/advertisement-services/details-10763.html",
+   "source_id": "bppa-govt",
+   "source": "BPPA tender notices (Govt)",
+   "kind": "public",
+   "first_seen": "2026-12-28T11:16:31+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
+   "also_at": [],
+   "nature": "Services",
+   "ref_no": "46.00.0000.303.007.07.003.26-833",
+   "district": "Dhaka",
+   "needs_ai": false,
+   "via": "bppa",
+   "ministry": "Ministry of Local Government, Rural Development and Co-operatives",
+   "funding": "Development Budget Loan",
+   "detail_done": true
+  },
+  {
+   "id": "bppa-services-10764",
+   "title": "Consulting Services for Integrated Multimodal Transport Master Plan (IMMTMP) with Investment Prioritization and Financing Options Memo No. & Package No. TAPP_SP-3",
+   "organization": "Project Director (ACE), RHD Sylhet-Charkhai-Sheola Highway Improvement Projec",
+   "category": "Consultancy",
+   "deadline": "2027-02-01",
+   "published": "2026-12-28",
+   "summary": "",
+   "link": "https://www.bppa.gov.bd/advertisement-services/details-10764.html",
+   "source_id": "bppa-govt",
+   "source": "BPPA tender notices (Govt)",
+   "kind": "public",
+   "first_seen": "2026-12-28T11:16:31+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
+   "also_at": [],
+   "nature": "Services",
+   "ref_no": "35.01.2607.077.61.005.26-1521",
+   "deadline_time": "01:00 PM",
+   "district": "Dhaka",
+   "needs_ai": false,
+   "via": "bppa",
+   "ministry": "Ministry of Road Transport and Bridges",
+   "funding": "Development Budget Grant/Credit",
+   "partner": "World Bank",
+   "detail_done": true
+  },
   {
    "id": "bppa-goods-99175",
    "title": "OPEN SOURCE INTELLIGENCE SYSTEM AND RELATED SERVICES",
@@ -6313,7 +6474,7 @@
    "source": "e-GP eTenders list (Govt)",
    "kind": "public",
    "first_seen": "2026-12-24T10:12:16+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [
     "https://www.bppa.gov.bd/advertisement-works/details-99164.html"
    ],
@@ -14894,7 +15055,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -14912,7 +15073,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -14930,7 +15091,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -14948,7 +15109,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -14966,7 +15127,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -14984,7 +15145,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15002,7 +15163,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15020,7 +15181,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15038,7 +15199,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15056,7 +15217,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15074,7 +15235,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15092,7 +15253,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15110,7 +15271,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15128,7 +15289,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15146,7 +15307,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15164,7 +15325,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15182,7 +15343,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15200,7 +15361,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15218,7 +15379,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15236,7 +15397,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15254,7 +15415,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15272,7 +15433,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15290,7 +15451,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15308,7 +15469,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15326,7 +15487,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15344,7 +15505,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15362,7 +15523,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15380,7 +15541,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15398,7 +15559,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15416,7 +15577,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15434,7 +15595,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15452,7 +15613,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15470,7 +15631,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15488,7 +15649,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15506,7 +15667,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15524,7 +15685,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15542,7 +15703,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15560,7 +15721,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15578,7 +15739,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15596,7 +15757,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15614,7 +15775,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15632,7 +15793,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15650,7 +15811,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15668,7 +15829,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15686,7 +15847,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15704,7 +15865,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15722,7 +15883,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15740,7 +15901,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15758,7 +15919,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -15776,7 +15937,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-23T20:39:00+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -16308,7 +16469,7 @@
    "source": "e-GP eTenders list (Govt)",
    "kind": "public",
    "first_seen": "2026-12-23T13:38:52+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [
     "https://www.bppa.gov.bd/advertisement-works/details-99165.html"
    ],
@@ -25724,7 +25885,7 @@
    "source": "e-GP eTenders list (Govt)",
    "kind": "public",
    "first_seen": "2026-12-22T16:41:58+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [
     "https://www.bppa.gov.bd/advertisement-goods/details-99148.html"
    ],
@@ -40225,7 +40386,7 @@
    "source": "e-GP eTenders list (Govt)",
    "kind": "public",
    "first_seen": "2026-12-20T12:03:33+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [
     "https://www.bppa.gov.bd/advertisement-goods/details-99170.html"
    ],
@@ -44286,7 +44447,7 @@
    "source": "e-GP eTenders list (Govt)",
    "kind": "public",
    "first_seen": "2026-12-20T04:52:48+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [
     "https://www.bppa.gov.bd/advertisement-works/details-99138.html"
    ],
@@ -45662,7 +45823,7 @@
    "source": "e-GP eTenders list (Govt)",
    "kind": "public",
    "first_seen": "2026-12-17T19:43:11+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [
     "https://www.bppa.gov.bd/advertisement-works/details-99163.html"
    ],
@@ -52113,7 +52274,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-17T12:55:03+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": false,
    "via": "worldbank"
@@ -52131,7 +52292,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-17T12:55:03+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": false,
    "via": "worldbank"
@@ -52149,7 +52310,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-17T12:55:03+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -53323,7 +53484,7 @@
    "source": "e-GP eTenders list (Govt)",
    "kind": "public",
    "first_seen": "2026-12-17T05:44:40+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [
     "https://www.bppa.gov.bd/advertisement-goods/details-99132.html"
    ],
@@ -55052,7 +55213,7 @@
    "source": "e-GP eTenders list (Govt)",
    "kind": "public",
    "first_seen": "2026-12-17T05:44:40+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [
     "https://www.bppa.gov.bd/advertisement-goods/details-99126.html"
    ],
@@ -65850,7 +66011,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-15T12:00:01+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": false,
    "via": "worldbank"
@@ -65868,7 +66029,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-15T12:00:01+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -66952,7 +67113,7 @@
    "source": "e-GP eTenders list (Govt)",
    "kind": "public",
    "first_seen": "2026-12-14T13:56:57+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [
     "https://www.bppa.gov.bd/advertisement-works/details-99115.html"
    ],
@@ -71955,7 +72116,7 @@
    "source": "e-GP eTenders list (Govt)",
    "kind": "public",
    "first_seen": "2026-12-14T13:56:57+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [
     "https://www.bppa.gov.bd/advertisement-goods/details-99122.html"
    ],
@@ -76328,7 +76489,7 @@
    "source": "e-GP eTenders list (Govt)",
    "kind": "public",
    "first_seen": "2026-12-13T21:24:38+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [
     "https://www.bppa.gov.bd/advertisement-goods/details-99113.html"
    ],
@@ -100424,7 +100585,7 @@
    "source": "e-GP eTenders list (Govt)",
    "kind": "public",
    "first_seen": "2026-12-09T03:43:46+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [
     "https://www.bppa.gov.bd/advertisement-physical-service/details-99097.html"
    ],
@@ -100451,7 +100612,7 @@
    "source": "e-GP eTenders list (Govt)",
    "kind": "public",
    "first_seen": "2026-12-09T03:43:46+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [
     "https://www.bppa.gov.bd/advertisement-physical-service/details-99099.html"
    ],
@@ -101841,7 +102002,7 @@
    "source": "e-GP eTenders list (Govt)",
    "kind": "public",
    "first_seen": "2026-12-08T18:12:06+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [
     "https://www.bppa.gov.bd/advertisement-works/details-99162.html"
    ],
@@ -101868,7 +102029,7 @@
    "source": "e-GP eTenders list (Govt)",
    "kind": "public",
    "first_seen": "2026-12-08T18:12:06+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [
     "https://www.bppa.gov.bd/advertisement-works/details-99161.html"
    ],
@@ -102591,7 +102752,7 @@
    "source": "e-GP eTenders list (Govt)",
    "kind": "public",
    "first_seen": "2026-12-08T18:12:06+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [
     "https://www.bppa.gov.bd/advertisement-works/details-99109.html"
    ],
@@ -117107,7 +117268,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-07T13:10:05+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": false,
    "via": "worldbank"
@@ -119646,7 +119807,7 @@
    "source": "e-GP eTenders list (Govt)",
    "kind": "public",
    "first_seen": "2026-12-06T11:46:19+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [
     "https://www.bppa.gov.bd/advertisement-physical-service/details-99079.html"
    ],
@@ -121401,7 +121562,7 @@
    "source": "e-GP eTenders list (Govt)",
    "kind": "public",
    "first_seen": "2026-12-06T11:46:19+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [
     "https://www.bppa.gov.bd/advertisement-goods/details-99089.html",
     "https://www.bppa.gov.bd/advertisement-goods/details-99090.html"
@@ -134600,7 +134761,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-03T17:16:25+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -134618,7 +134779,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-03T17:16:25+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -135680,7 +135841,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-02T15:05:50+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": false,
    "via": "worldbank"
@@ -135698,7 +135859,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-02T15:05:50+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": false,
    "via": "worldbank"
@@ -141042,7 +141203,7 @@
    "source": "e-GP eTenders list (Govt)",
    "kind": "public",
    "first_seen": "2026-12-01T16:00:20+00:00",
-   "last_seen": "2026-12-24T10:12:16+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [
     "https://www.bppa.gov.bd/advertisement-works/details-99053.html",
     "https://www.bppa.gov.bd/advertisement-works/details-99055.html"
@@ -145558,7 +145719,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-01T16:00:20+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": false,
    "via": "worldbank"
@@ -145576,7 +145737,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-01T16:00:20+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": false,
    "via": "worldbank"
@@ -145594,7 +145755,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-01T16:00:20+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": false,
    "via": "worldbank"
@@ -145612,7 +145773,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-12-01T16:00:20+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": false,
    "via": "worldbank"
@@ -149586,7 +149747,7 @@
    "source": "e-GP eTenders list (Govt)",
    "kind": "public",
    "first_seen": "2026-11-30T22:28:40+00:00",
-   "last_seen": "2026-12-24T10:12:16+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [
     "https://www.bppa.gov.bd/advertisement-works/details-99056.html"
    ],
@@ -150052,7 +150213,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-11-30T22:28:40+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -151055,7 +151216,7 @@
    "source": "e-GP eTenders list (Govt)",
    "kind": "public",
    "first_seen": "2026-11-30T08:07:23+00:00",
-   "last_seen": "2026-12-24T10:12:16+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [
     "https://www.bppa.gov.bd/advertisement-works/details-99035.html"
    ],
@@ -158656,7 +158817,7 @@
    "source": "e-GP eTenders list (Govt)",
    "kind": "public",
    "first_seen": "2026-11-29T17:45:32+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [
     "https://www.bppa.gov.bd/advertisement-physical-service/details-99027.html"
    ],
@@ -160630,7 +160791,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-11-29T17:45:32+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": false,
    "via": "worldbank"
@@ -160909,7 +161070,7 @@
    "source": "e-GP eTenders list (Govt)",
    "kind": "public",
    "first_seen": "2026-11-29T07:17:46+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [
     "https://www.bppa.gov.bd/advertisement-goods/details-99017.html",
     "https://www.bppa.gov.bd/advertisement-goods/details-99088.html"
@@ -160937,7 +161098,7 @@
    "source": "e-GP eTenders list (Govt)",
    "kind": "public",
    "first_seen": "2026-11-29T07:17:46+00:00",
-   "last_seen": "2026-12-24T10:12:16+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [
     "https://www.bppa.gov.bd/advertisement-works/details-99022.html"
    ],
@@ -166676,7 +166837,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-11-27T12:07:35+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": false,
    "via": "worldbank"
@@ -170361,7 +170522,7 @@
    "source": "e-GP eTenders list (Govt)",
    "kind": "public",
    "first_seen": "2026-11-26T16:49:02+00:00",
-   "last_seen": "2026-12-24T10:12:16+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [
     "https://www.bppa.gov.bd/advertisement-works/details-99012.html"
    ],
@@ -202719,7 +202880,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-11-23T12:24:20+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": false,
    "via": "worldbank"
@@ -202737,7 +202898,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-11-23T12:24:20+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": false,
    "via": "worldbank"
@@ -241621,7 +241782,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-11-17T18:31:37+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": false,
    "via": "worldbank"
@@ -251037,7 +251198,7 @@
    "source": "e-GP eTenders list (Govt)",
    "kind": "public",
    "first_seen": "2026-11-15T10:46:21+00:00",
-   "last_seen": "2026-12-24T10:12:16+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [
     "https://www.bppa.gov.bd/advertisement-works/details-98996.html",
     "https://www.bppa.gov.bd/advertisement-works/details-98997.html",
@@ -262610,7 +262771,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-11-11T21:54:50+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": false,
    "via": "worldbank"
@@ -264668,7 +264829,7 @@
    "source": "e-GP eTenders list (Govt)",
    "kind": "public",
    "first_seen": "2026-11-10T14:50:14+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [
     "https://www.bppa.gov.bd/advertisement-physical-service/details-98870.html"
    ],
@@ -266300,7 +266461,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-11-09T19:46:07+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": false,
    "via": "worldbank"
@@ -266318,7 +266479,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-11-09T19:46:07+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": false,
    "via": "worldbank"
@@ -267379,7 +267540,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-11-06T16:45:26+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": false,
    "via": "worldbank"
@@ -267397,7 +267558,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-11-06T16:45:26+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": false,
    "via": "worldbank"
@@ -267758,7 +267919,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-11-05T17:22:05+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": false,
    "via": "worldbank"
@@ -267776,7 +267937,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-11-05T17:22:05+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": false,
    "via": "worldbank"
@@ -267794,7 +267955,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-11-05T17:22:05+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": false,
    "via": "worldbank"
@@ -267812,7 +267973,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-11-05T17:22:05+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": false,
    "via": "worldbank"
@@ -267830,7 +267991,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-11-05T17:22:05+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": false,
    "via": "worldbank"
@@ -268418,7 +268579,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-11-04T14:26:05+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": false,
    "via": "worldbank"
@@ -268436,7 +268597,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-11-04T14:26:05+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": false,
    "via": "worldbank"
@@ -268985,7 +269146,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-11-03T17:00:37+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": false,
    "via": "worldbank"
@@ -270316,7 +270477,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-10-29T18:26:47+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": true,
    "via": "worldbank"
@@ -270334,7 +270495,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-10-28T12:45:27+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": false,
    "via": "worldbank"
@@ -270352,7 +270513,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-10-24T08:29:59+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": false,
    "via": "worldbank"
@@ -270370,7 +270531,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-10-24T08:29:59+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": false,
    "via": "worldbank"
@@ -270388,7 +270549,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-10-24T08:29:59+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": false,
    "via": "worldbank"
@@ -270406,7 +270567,7 @@
    "source": "World Bank (Bangladesh)",
    "kind": "development",
    "first_seen": "2026-10-24T08:29:59+00:00",
-   "last_seen": "2026-12-28T01:00:11+00:00",
+   "last_seen": "2026-12-28T11:16:31+00:00",
    "also_at": [],
    "needs_ai": false,
    "via": "worldbank"
